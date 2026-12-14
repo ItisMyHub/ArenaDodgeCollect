@@ -35,8 +35,8 @@ Main features in this scene:
 - Contains:
   - A player character (capsule) with a `Rigidbody`.
   - Walls forming the play area.
-  - At least one **moving hazard**.
-  - Several **collectibles** placed around the arena.
+  - One **moving hazard**.
+  - 5 **collectibles** placed around the arena.
 
 Flow:
 
